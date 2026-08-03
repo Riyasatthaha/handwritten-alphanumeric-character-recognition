@@ -2,6 +2,7 @@
 
 A Machine Learning project that recognizes handwritten digits (0–9), uppercase letters (A–Z), and lowercase letters (a–z) from images using an **MLP (Multi-Layer Perceptron) Classifier**. The project includes image preprocessing, model training, prediction with confidence scores, and a Streamlit web application for easy interaction.
 
+Live Demo: https://handwritten-alphanumeric-character-recognition-kstr3kkp4npufco.streamlit.app/
 ---
 
 ## 🚀 Features
